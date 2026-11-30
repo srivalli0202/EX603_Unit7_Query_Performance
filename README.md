@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- Student Name: [Your full name]
-- Teammates: [Your teammates' names]
+- Student Name: [Srivalli Kareti]
+- Teammates: [Tzu Ching Lin]
 
 ## Project Overview
 
