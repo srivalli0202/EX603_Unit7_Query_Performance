@@ -1,0 +1,3 @@
+### Schema Recommendation - Adding Region
+
+I recommend using normalization by creating a separate regions table and adding a region_id column to the listeners table receives a new record every time a song is played, this approach avoids repeatedly storing region information and reduces storage overhead. Although additional joins are required to generate regional reports, appropriate indexes can help reduce the cost of these joins. This approach also avoids creating a large region based index on millions of play records. From Report A, I learned that a well designed composite index can significantly improve query performance by helping PostgreSQL locate the required records effeciently.
